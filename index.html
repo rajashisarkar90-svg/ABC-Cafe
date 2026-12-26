@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PHORING | Digital Menus</title>
+  <meta name="description" content="Premium QR digital menus for restaurants and cafes.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: #f5f0e5;
+      line-height: 1.6;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #29251c;
+    }
+    .logo { color: #d6b56d; font-size: 25px; font-weight: bold; letter-spacing: 4px; }
+    nav a { color: #eee; text-decoration: none; margin-left: 20px; font-size: 14px; }
+    .hero { text-align: center; padding: 100px 20px 85px; }
+    .tag { color: #d6b56d; letter-spacing: 3px; font-size: 12px; }
+    h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.1; margin: 22px 0; }
+    h1 span { color: #d6b56d; }
+    .hero p { color: #aaa; max-width: 580px; margin: 0 auto 30px; }
+    .btn {
+      display: inline-block; background: #d6b56d; color: #111;
+      padding: 13px 25px; text-decoration: none; border-radius: 4px;
+      font-weight: bold;
+    }
+    section { padding: 65px 8%; }
+    .section-title { text-align: center; font-size: 32px; margin-bottom: 12px; }
+    .section-desc { text-align: center; color: #999; margin-bottom: 35px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
+    .card {
+      background: #151515; border: 1px solid #30291d;
+      padding: 25px; border-radius: 8px;
+    }
+    .card h3 { color: #d6b56d; margin-bottom: 10px; }
+    .card p { color: #aaa; font-size: 14px; }
+    .contact { text-align: center; background: #15130f; }
+    footer { text-align: center; padding: 25px; color: #777; font-size: 13px; }
+    @media(max-width: 600px) {
+      header { padding: 18px 5%; }
+      nav a { margin-left: 10px; font-size: 12px; }
+      section { padding: 50px 6%; }
+      .hero { padding: 75px 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">PHORING</div>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">PREMIUM DIGITAL MENU SOLUTIONS</div>
+      <h1>Smart Menus.<br><span>Better Dining.</span></h1>
+      <p>Give your restaurant a modern experience with beautiful QR menus, food photos, prices and easy ordering.</p>
+      <a class="btn" href="#contact">Get Started</a>
+    </section>
+
+    <section id="services">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-desc">Everything your restaurant needs for a modern menu.</p>
+      <div class="cards">
+        <div class="card">
+          <h3>QR Digital Menu</h3>
+          <p>Customers scan a QR code to view your restaurant menu on their phones.</p>
+        </div>
+        <div class="card">
+          <h3>Food Photos & Prices</h3>
+          <p>Display food pictures, descriptions and prices in an attractive layout.</p>
+        </div>
+        <div class="card">
+          <h3>Menu Updates</h3>
+          <p>Keep menu information updated, including unavailable food items.</p>
+        </div>
+        <div class="card">
+          <h3>WhatsApp Orders</h3>
+          <p>Make it easier for customers to contact your restaurant about orders.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2 class="section-title">Let's Build Your Digital Menu</h2>
+      <p class="section-desc">Give your restaurant a premium digital identity.</p>
+      <a class="btn" href="mailto:YOUR_EMAIL@example.com">Contact PHORING</a>
+    </section>
+  </main>
+
+  <footer>© 2026 PHORING Digital Menus. All rights reserved.</footer>
+</body>
+</html>
