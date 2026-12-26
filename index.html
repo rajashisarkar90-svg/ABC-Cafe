@@ -2,104 +2,194 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>PHORING | Digital Menus</title>
-  <meta name="description" content="Premium QR digital menus for restaurants and cafes.">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #0b0b0b;
-      color: #f5f0e5;
-      line-height: 1.6;
-    }
-    header {
-      padding: 22px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #29251c;
-    }
-    .logo { color: #d6b56d; font-size: 25px; font-weight: bold; letter-spacing: 4px; }
-    nav a { color: #eee; text-decoration: none; margin-left: 20px; font-size: 14px; }
-    .hero { text-align: center; padding: 100px 20px 85px; }
-    .tag { color: #d6b56d; letter-spacing: 3px; font-size: 12px; }
-    h1 { font-size: clamp(38px, 7vw, 68px); line-height: 1.1; margin: 22px 0; }
-    h1 span { color: #d6b56d; }
-    .hero p { color: #aaa; max-width: 580px; margin: 0 auto 30px; }
-    .btn {
-      display: inline-block; background: #d6b56d; color: #111;
-      padding: 13px 25px; text-decoration: none; border-radius: 4px;
-      font-weight: bold;
-    }
-    section { padding: 65px 8%; }
-    .section-title { text-align: center; font-size: 32px; margin-bottom: 12px; }
-    .section-desc { text-align: center; color: #999; margin-bottom: 35px; }
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 20px; }
-    .card {
-      background: #151515; border: 1px solid #30291d;
-      padding: 25px; border-radius: 8px;
-    }
-    .card h3 { color: #d6b56d; margin-bottom: 10px; }
-    .card p { color: #aaa; font-size: 14px; }
-    .contact { text-align: center; background: #15130f; }
-    footer { text-align: center; padding: 25px; color: #777; font-size: 13px; }
-    @media(max-width: 600px) {
-      header { padding: 18px 5%; }
-      nav a { margin-left: 10px; font-size: 12px; }
-      section { padding: 50px 6%; }
-      .hero { padding: 75px 18px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABC-Cafe | Premium Dining</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b0b0b;color:#fff;font-family:Arial,sans-serif}
+header{padding:20px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #333}
+.logo{font-size:25px;color:#d6b565;font-weight:bold;letter-spacing:3px}
+header a{color:white;text-decoration:none}
+.hero{text-align:center;padding:65px 20px}
+.hero p{color:#bbb}
+h1 span{color:#d6b565}
+h1{font-size:38px}
+h2{text-align:center;margin:35px 0;color:#d6b565}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:20px 6%}
+.item{background:#171717;border:1px solid #333;border-radius:14px;overflow:hidden}
+.item img{width:100%;height:165px;object-fit:cover}
+.details{padding:15px}
+.details h3{margin:5px 0}
+.price{color:#d6b565;font-weight:bold;font-size:19px}
+button{background:#d6b565;color:#111;border:0;padding:12px 18px;border-radius:7px;font-weight:bold;cursor:pointer}
+.cart{margin:30px 6%;padding:22px;background:#171717;border:1px solid #444;border-radius:14px}
+.cart-row{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #333}
+input{width:100%;padding:13px;margin:7px 0;background:#222;color:white;border:1px solid #555;border-radius:7px}
+.order{width:100%;background:#25D366;margin-top:15px;font-size:16px}
+footer{text-align:center;padding:25px;color:#999;border-top:1px solid #333}
+</style>
 </head>
 <body>
-  <header>
-    <div class="logo">PHORING</div>
-    <nav>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="tag">PREMIUM DIGITAL MENU SOLUTIONS</div>
-      <h1>Smart Menus.<br><span>Better Dining.</span></h1>
-      <p>Give your restaurant a modern experience with beautiful QR menus, food photos, prices and easy ordering.</p>
-      <a class="btn" href="#contact">Get Started</a>
-    </section>
+<header>
+<div class="logo">ABC-CAFE</div>
+<a href="#menu">MENU</a>
+</header>
 
-    <section id="services">
-      <h2 class="section-title">Our Services</h2>
-      <p class="section-desc">Everything your restaurant needs for a modern menu.</p>
-      <div class="cards">
-        <div class="card">
-          <h3>QR Digital Menu</h3>
-          <p>Customers scan a QR code to view your restaurant menu on their phones.</p>
-        </div>
-        <div class="card">
-          <h3>Food Photos & Prices</h3>
-          <p>Display food pictures, descriptions and prices in an attractive layout.</p>
-        </div>
-        <div class="card">
-          <h3>Menu Updates</h3>
-          <p>Keep menu information updated, including unavailable food items.</p>
-        </div>
-        <div class="card">
-          <h3>WhatsApp Orders</h3>
-          <p>Make it easier for customers to contact your restaurant about orders.</p>
-        </div>
-      </div>
-    </section>
+<section class="hero">
+<p style="color:#d6b565;letter-spacing:4px">PREMIUM DINING EXPERIENCE</p>
+<h1>Delicious Food.<br><span>Beautiful Moments.</span></h1>
+<p>Fresh food, great taste and easy WhatsApp ordering.</p>
+<button onclick="document.getElementById('menu').scrollIntoView()">Explore Menu</button>
+</section>
 
-    <section class="contact" id="contact">
-      <h2 class="section-title">Let's Build Your Digital Menu</h2>
-      <p class="section-desc">Give your restaurant a premium digital identity.</p>
-      <a class="btn" href="mailto:YOUR_EMAIL@example.com">Contact PHORING</a>
-    </section>
-  </main>
+<h2 id="menu">OUR FOOD MENU</h2>
 
-  <footer>© 2026 PHORING Digital Menus. All rights reserved.</footer>
+<div class="menu" id="products"></div>
+
+<section class="cart">
+<h2>YOUR CART</h2>
+<div id="cartItems">Your cart is empty.</div>
+<h3 id="total">Total: ₹0</h3>
+
+<input id="customer" placeholder="Your name">
+<input id="table" placeholder="Table number / Pickup">
+
+<button class="order" onclick="sendOrder()">
+Order via WhatsApp
+</button>
+</section>
+
+<footer>
+© 2026 ABC-Cafe | All Rights Reserved
+</footer>
+
+<script>
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+const foods = [
+{
+name:"Classic Burger",
+price:149,
+image:"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600"
+},
+{
+name:"Margherita Pizza",
+price:199,
+image:"https://images.unsplash.com/photo-1579751626657-72bc17010498?w=600"
+},
+{
+name:"French Fries",
+price:99,
+image:"https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600"
+},
+{
+name:"Cold Coffee",
+price:89,
+image:"https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+},
+{
+name:"Pasta",
+price:179,
+image:"https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=600"
+},
+{
+name:"Chocolate Dessert",
+price:129,
+image:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"
+}
+];
+
+let cart = {};
+
+function showMenu(){
+document.getElementById("products").innerHTML =
+foods.map((food,i)=>`
+<div class="item">
+<img src="${food.image}" alt="${food.name}">
+<div class="details">
+<h3>${food.name}</h3>
+<p class="price">₹${food.price}</p>
+<button onclick="addItem(${i})">Add to Cart +</button>
+</div>
+</div>
+`).join("");
+}
+
+function addItem(i){
+cart[i]=(cart[i]||0)+1;
+showCart();
+}
+
+function changeItem(i,amount){
+cart[i]+=amount;
+if(cart[i]<=0) delete cart[i];
+showCart();
+}
+
+function showCart(){
+let html="";
+let total=0;
+
+Object.keys(cart).forEach(i=>{
+let f=foods[i];
+let qty=cart[i];
+total+=f.price*qty;
+html+=`
+<div class="cart-row">
+<span>${f.name} × ${qty}</span>
+<span>
+₹${f.price*qty}
+<button onclick="changeItem(${i},-1)">−</button>
+<button onclick="changeItem(${i},1)">+</button>
+</span>
+</div>`;
+});
+
+document.getElementById("cartItems").innerHTML=
+html||"Your cart is empty.";
+document.getElementById("total").innerText="Total: ₹"+total;
+}
+
+function sendOrder(){
+if(Object.keys(cart).length===0){
+alert("Please add food to your cart.");
+return;
+}
+
+if(WHATSAPP_NUMBER.includes("X")){
+alert("Please add your WhatsApp number in the code first.");
+return;
+}
+
+let name=document.getElementById("customer").value.trim();
+let table=document.getElementById("table").value.trim();
+
+if(!name||!table){
+alert("Please enter your name and table number or pickup.");
+return;
+}
+
+let message="Hello ABC-Cafe! I want to place an order.%0A";
+message+="Name: "+encodeURIComponent(name)+"%0A";
+message+="Table/Pickup: "+encodeURIComponent(table)+"%0A%0A";
+
+let total=0;
+Object.keys(cart).forEach(i=>{
+let f=foods[i];
+message+=encodeURIComponent(f.name+" x "+cart[i])+
+" - Rs. "+(f.price*cart[i])+"%0A";
+total+=f.price*cart[i];
+});
+
+message+="%0ATotal: Rs. "+total;
+window.open("https://wa.me/"+WHATSAPP_NUMBER+
+"?text="+message,"_blank");
+}
+
+showMenu();
+showCart();
+</script>
 </body>
 </html>
